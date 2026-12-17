@@ -71,7 +71,7 @@ Every figure below reconciles to the exact cent against the raw Excel dataset (`
 > 💡 *Export your three Power BI pages as PNGs into an `assets/` folder (or drag-and-drop them directly into GitHub's README editor) to render the live previews below.*
 
 ### 1️⃣ Page 1: Executive P&L & Holiday Campaign Effectiveness
-![Executive P&L & Holiday Campaign Effectiveness](assets/page1_executive_pnl.png)
+<img width="672" height="379" alt="Executive P L   Campaigns" src="https://github.com/user-attachments/assets/33ec6bf4-c5d4-4ef0-80a5-ff187b911276" />
 
 * **Visuals & Interactivity:**
   * **Profit Bridge (Native Waterfall):** Visualizes the full €1.65M → €197.5K compression across all 8 cost deductions.
