@@ -80,7 +80,7 @@ Every figure below reconciles to the exact cent against the raw Excel dataset (`
   * **Campaign Objective Alignment Scorecard (Native Matrix):** Expandable `+` hierarchy verifying whether each campaign achieved its stated `DimCampaign[Objective]` and exposing the 2025/26 Black Friday turnaround.
 
 ### 2️⃣ Page 2: Discounts, Returns & Products
-![Discounts, Returns & Products](assets/page2_discounts_returns.png)
+<img width="673" height="380" alt="Discounts, Returns   Products" src="https://github.com/user-attachments/assets/57ba9fce-1115-4bbd-adf7-34b44f588f1a" />
 
 * **Visuals & Interactivity:**
   * **The Discount Cliff (ZoomCharts Drill Down Combo PRO):** Maps Net Sales, Contribution Profit (teal positive / crimson negative via `0`-threshold conditional formatting), and Unit Return Rate % across all 6 discount bands.
@@ -89,7 +89,7 @@ Every figure below reconciles to the exact cent against the raw Excel dataset (`
   * **Subcategory & Rival Brand Break-Even Scorecard (Native Matrix):** Expandable `+` scorecard comparing rival brands inside each subcategory and showing `Min Kept-Loss Discount %` (the exact discount where kept items turn unprofitable).
 
 ### 3️⃣ Page 3: European Markets, Channels & Baskets
-![European Markets, Channels & Baskets](assets/page3_markets_channels.png)
+<img width="673" height="379" alt="Markets, Channels   Baskets" src="https://github.com/user-attachments/assets/0a0ce0f6-4a81-4486-b58c-362280ef2e86" />
 
 * **Visuals & Interactivity:**
   * **European City Profitability Map (ZoomCharts Drill Down Map PRO):** Dynamic pixel-scaled bubbles (`Net Sales`) and hex-coded margin colors (`CM%`: Red `<15%`, Amber `15%–20%`, Teal `20%+`) across all 8 EU cities.
